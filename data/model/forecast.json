@@ -1,29 +1,29 @@
 {
  "meta": {
-  "generated_at": "2026-11-29T13:59:22Z",
-  "data_through": "2026-11-28",
+  "generated_at": "2026-11-30T16:39:02Z",
+  "data_through": "2026-11-29",
   "n_sims": 10000,
   "horizon_days": 1095,
   "seed": 42,
-  "start_smooth_vol_usd": 141435827.0,
-  "capture_bps_30d": 3.73,
-  "near_price": 2.9749,
+  "start_smooth_vol_usd": 138009818.0,
+  "capture_bps_30d": 3.78,
+  "near_price": 2.96,
   "price_source": "coins.llama.fi live",
   "supply": 1309640573,
   "break_even_thresholds": {
    "cap25": {
-    "usd": 714544072.0,
-    "label": "$715M (2.5% cap)"
+    "usd": 702160204.0,
+    "label": "$702M (2.5% cap)"
    },
    "cap16": {
-    "usd": 457308206.0,
-    "label": "$457M (1.6% cap)"
+    "usd": 449382531.0,
+    "label": "$449M (1.6% cap)"
    }
   },
   "crossing_definition": "sustained: 30-day average volume reaches the threshold, not a one-day touch",
   "model_rationale": "GBM on daily volume was tested and rejected: the calibration double-counted the Ito correction, and daily volatility near 0.35 compounds to a one-year dispersion that makes any crossing probability an artifact. An unconstrained AR(1) on the log 30-day average was also tested and rejected: the fitted phi of roughly 0.998 cannot be distinguished from a unit root, so its implied stationary level is an unstable extrapolation. The model is therefore a random walk with drift on the log 30-day average with bootstrapped residuals, plus a 30-day block bootstrap of daily returns as a non-parametric check.",
   "caveats": [
-   "Drift estimated from a trending window extrapolates that trend; +15%/yr (365d) and +335%/yr (180d) are not sustainable indefinitely, so long-horizon probabilities are upper bounds",
+   "Drift estimated from a trending window extrapolates that trend; +13%/yr (365d) and +304%/yr (180d) are not sustainable indefinitely, so long-horizon probabilities are upper bounds",
    "A random walk cannot anticipate structural breaks, new integrations, or saturation of the current growth driver",
    "Thresholds move with NEAR price and capture rate; they are recomputed at every run and shown in the header",
    "Residual bootstrap preserves the empirical error distribution but assumes errors are exchangeable over time",
@@ -35,23 +35,23 @@
    "method": "random walk with drift on log 30d-average volume, residual bootstrap",
    "window": "365d",
    "label": "Trend 365d",
-   "note": "flat drift (+15%/yr) \u00b7 unit root imposed (fitted phi 0.999)",
+   "note": "flat drift (+13%/yr) \u00b7 unit root imposed (fitted phi 0.999)",
    "params": {
-    "daily_drift": 0.000378,
-    "annualized_drift": 0.1481,
-    "sigma_resid": 0.02089,
-    "phi_unconstrained": 0.9994
+    "daily_drift": 0.000338,
+    "annualized_drift": 0.1313,
+    "sigma_resid": 0.02092,
+    "phi_unconstrained": 0.9992
    },
    "crossing_probs": {
     "cap25": {
      "12": 0.0,
-     "24": 0.0128,
-     "36": 0.064
+     "24": 0.0116,
+     "36": 0.0572
     },
     "cap16": {
-     "12": 0.0067,
-     "24": 0.09,
-     "36": 0.2108
+     "12": 0.0059,
+     "24": 0.0817,
+     "36": 0.1914
     }
    }
   },
@@ -59,22 +59,22 @@
    "method": "random walk with drift on log 30d-average volume, residual bootstrap",
    "window": "180d",
    "label": "Trend 180d",
-   "note": "positive drift (+335%/yr) \u00b7 unit root imposed (fitted phi 0.998)",
+   "note": "positive drift (+304%/yr) \u00b7 unit root imposed (fitted phi 0.997)",
    "params": {
-    "daily_drift": 0.004028,
-    "annualized_drift": 3.3504,
-    "sigma_resid": 0.0193,
-    "phi_unconstrained": 0.9975
+    "daily_drift": 0.003827,
+    "annualized_drift": 3.0422,
+    "sigma_resid": 0.01941,
+    "phi_unconstrained": 0.9971
    },
    "crossing_probs": {
     "cap25": {
-     "12": 0.3723,
-     "24": 0.9964,
+     "12": 0.2914,
+     "24": 0.9898,
      "36": 1.0
     },
     "cap16": {
-     "12": 0.8189,
-     "24": 0.9999,
+     "12": 0.7622,
+     "24": 0.9992,
      "36": 1.0
     }
    }
@@ -83,42 +83,42 @@
    "method": "30d block bootstrap of daily log returns",
    "window": "180d",
    "label": "Bootstrap 180d",
-   "note": "30d blocks of daily log returns \u00b7 negative drift",
+   "note": "30d blocks of daily log returns \u00b7 flat drift",
    "params": {
-    "mean_daily_log_ret": -0.00154,
-    "sigma_daily": 0.3664
+    "mean_daily_log_ret": 0.00022,
+    "sigma_daily": 0.3662
    },
    "crossing_probs": {
     "cap25": {
-     "12": 0.1494,
-     "24": 0.244,
-     "36": 0.2983
+     "12": 0.1806,
+     "24": 0.3496,
+     "36": 0.4469
     },
     "cap16": {
-     "12": 0.2197,
-     "24": 0.3195,
-     "36": 0.3724
+     "12": 0.2707,
+     "24": 0.4422,
+     "36": 0.5336
     }
    }
   },
   "block_bootstrap_full": {
    "method": "30d block bootstrap of daily log returns",
-   "window": "718d",
-   "label": "Bootstrap 718d",
+   "window": "719d",
+   "label": "Bootstrap 719d",
    "note": "30d blocks of daily log returns \u00b7 positive drift \u00b7 includes early growth phase \u00b7 upper bound",
    "params": {
-    "mean_daily_log_ret": 0.01087,
-    "sigma_daily": 0.6117
+    "mean_daily_log_ret": 0.01101,
+    "sigma_daily": 0.6113
    },
    "crossing_probs": {
     "cap25": {
-     "12": 0.8543,
-     "24": 0.9734,
-     "36": 0.9944
+     "12": 0.8673,
+     "24": 0.9762,
+     "36": 0.995
     },
     "cap16": {
-     "12": 0.9035,
-     "24": 0.9843,
+     "12": 0.9135,
+     "24": 0.9856,
      "36": 0.9962
     }
    }

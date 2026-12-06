@@ -109,10 +109,10 @@
   },
   "full_history_context": {
     "pre_avg_usd": 30592183.202272728,
-    "post_avg_usd": 97453492.3368421,
+    "post_avg_usd": 98877857.72377622,
     "pre_days": 440,
-    "post_days": 285,
-    "growth_ratio": 3.1855684078670845,
+    "post_days": 286,
+    "growth_ratio": 3.232128190067536,
     "note": "Full pre/post split includes NEAR Intents early growth phase (Dec 2024 onward); inflates apparent post-switch growth"
   }
 }

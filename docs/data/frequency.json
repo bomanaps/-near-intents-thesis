@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T16:43:27Z",
+  "generated_at": "2026-12-08T16:18:48Z",
   "question": "days on which daily protocol revenue covered full daily issuance",
-  "matched_days": 591,
-  "parquet_days": 727,
+  "matched_days": 592,
+  "parquet_days": 728,
   "supply_assumption": 1309640573,
   "price_source": "coins.llama.fi chart, coingecko:near, daily closes",
   "caveats": [

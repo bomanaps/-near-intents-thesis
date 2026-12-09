@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T16:18:54Z",
+  "generated_at": "2026-12-09T18:44:14Z",
   "question": "is NEAR's weekly return related to buyback activity, controlling for BTC and ETH",
   "sample": "weekly since 2026-02-23 (fee switch, start of buyback revenue)",
   "method": "OLS with Newey-West standard errors (4 lags); 1,000-permutation null for the headline t-stat",
@@ -16,32 +16,32 @@
  "results": {
   "headline_lagged": {
    "n_weeks": 42,
-   "coef_intensity": 193.1234,
-   "t_intensity": 0.457,
-   "coef_btc": 0.7,
-   "coef_eth": 0.096,
-   "permutation_p": 0.724
+   "coef_intensity": 194.4959,
+   "t_intensity": 0.467,
+   "coef_btc": 0.66,
+   "coef_eth": 0.128,
+   "permutation_p": 0.719
   },
   "contemporaneous_secondary": {
    "n_weeks": 42,
-   "coef_intensity": 1573.4773,
-   "t_intensity": 3.874,
-   "coef_btc": 1.585,
-   "coef_eth": -0.52
+   "coef_intensity": 1568.3326,
+   "t_intensity": 3.859,
+   "coef_btc": 1.545,
+   "coef_eth": -0.496
   },
   "excluding_rally": {
    "n_weeks": 34,
-   "coef_intensity": -294.7781,
-   "t_intensity": -0.95,
-   "coef_btc": 0.304,
-   "coef_eth": 0.333
+   "coef_intensity": -276.1745,
+   "t_intensity": -0.834,
+   "coef_btc": 0.318,
+   "coef_eth": 0.323
   },
   "placebo_volume": {
    "n_weeks": 42,
-   "coef_intensity": 0.2082,
-   "t_intensity": 0.824,
-   "coef_btc": 0.72,
-   "coef_eth": 0.029
+   "coef_intensity": 0.2091,
+   "t_intensity": 0.83,
+   "coef_btc": 0.671,
+   "coef_eth": 0.068
   }
  },
  "weekly": [
@@ -457,15 +457,15 @@
   },
   {
    "date": "2026-12-13",
-   "near_ret": 0.021962,
-   "btc_ret": 0.075189,
-   "eth_ret": 0.074511,
-   "intensity": 1.79125e-05,
+   "near_ret": 0.038209,
+   "btc_ret": 0.096817,
+   "eth_ret": 0.08299,
+   "intensity": 3.15738e-05,
    "intensity_lag": 0.0002314826,
    "vol_intensity_lag": 0.4734855537,
    "in_rally": false
   }
  ],
  "nw_lags": 4,
- "interpretation": "Lagged buyback intensity shows t = 0.457 with permutation p = 0.724: no detectable price effect of buyback intensity after market controls. With this sample size that is the expected result, and it is published as found. The thesis's break-even mechanism does not depend on a short-run price effect."
+ "interpretation": "Lagged buyback intensity shows t = 0.467 with permutation p = 0.719: no detectable price effect of buyback intensity after market controls. With this sample size that is the expected result, and it is published as found. The thesis's break-even mechanism does not depend on a short-run price effect."
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:45:48Z",
+ "generated_at": "2026-12-10T20:40:53Z",
  "note": "SHA-256 of every raw input and model output; the manifest excludes itself",
  "sources": {
   "volume_fees_revenue": "https://api.llama.fi/summary/{dexs,fees}/near-intents",
@@ -14,60 +14,60 @@
    "bytes": 3109
   },
   "data/raw/daily_metrics.parquet": {
-   "sha256": "52c08f4a5bed0b08e6eb4d7cd93ed1cb26009f2c48a885ef363eab3dcf13ccf7",
-   "bytes": 27756
+   "sha256": "c7fd5c2268b47b8d21840b31edffd1043b2c62e1c005fec84c23f2fd9cc446a9",
+   "bytes": 27817
   },
   "data/model/forecast.json": {
-   "sha256": "9446732756203316c6f530fed601ba5c644f4ce0d9746e21781e5ecc348567e8",
-   "bytes": 4024
+   "sha256": "c08a908f99d79e65468398b5d2202dc2f3ae80c08cddba2cb6488358e2fc570b",
+   "bytes": 4025
   },
   "data/model/fee_switch.json": {
-   "sha256": "b0fb2f02e7a3799a4bcbd530ff243354d643d56e8d3fe5dd4bba6037aed4fb1c",
-   "bytes": 4921
+   "sha256": "8758d372d0c5185297bb384f90eacdcc1c72d0c3ab9282394b0d3ffe1e0d1498",
+   "bytes": 4924
   },
   "data/model/onchain.json": {
    "sha256": "1f60d1e6edfc18df78aa67520d0cd31bf832d241a52bf3d7f76995a2b74cbc0d",
    "bytes": 6624
   },
   "data/model/frequency.json": {
-   "sha256": "5d34ba59f4e3c17b8bd93b04a4aa81f61ad23c47f3ccb7643c8cde468588f929",
+   "sha256": "75c65a421154c0b4f7b51efe3019dc1c0f1393177854fa42333f61f0fbe3d89e",
    "bytes": 1148
   },
   "data/model/price_link.json": {
-   "sha256": "8989c676af4e8657fb710ec90507bd2fab517459cd2cdb04c4c685de14a3c742",
-   "bytes": 11524
+   "sha256": "806cd8dae737a8d0a2177eadf75005760103f92337795e7278237b256507460b",
+   "bytes": 11527
   },
   "data/raw/treasury_balances.json": {
-   "sha256": "ba8fb0fc704931a41333f94b272e4d0ebb637254fb283981b18fd3cdd3025b1d",
-   "bytes": 133265
+   "sha256": "24339e39c45b128b0b17128c132479c9e43de842ee30b7143ca56e2e293eb505",
+   "bytes": 133732
   },
   "data/model/treasury.json": {
-   "sha256": "958005111f79831601a83424ac0b97b73451f9b0570e3396738644a9e8dd8c02",
-   "bytes": 150393
+   "sha256": "b4bff5c2aceb33b608aa512f650c7556cfa2fe9513234da6a4738f8183fc3263",
+   "bytes": 150911
   },
   "docs/data/forecast.json": {
-   "sha256": "9446732756203316c6f530fed601ba5c644f4ce0d9746e21781e5ecc348567e8",
-   "bytes": 4024
+   "sha256": "c08a908f99d79e65468398b5d2202dc2f3ae80c08cddba2cb6488358e2fc570b",
+   "bytes": 4025
   },
   "docs/data/fee_switch.json": {
-   "sha256": "b0fb2f02e7a3799a4bcbd530ff243354d643d56e8d3fe5dd4bba6037aed4fb1c",
-   "bytes": 4921
+   "sha256": "8758d372d0c5185297bb384f90eacdcc1c72d0c3ab9282394b0d3ffe1e0d1498",
+   "bytes": 4924
   },
   "docs/data/onchain.json": {
    "sha256": "1f60d1e6edfc18df78aa67520d0cd31bf832d241a52bf3d7f76995a2b74cbc0d",
    "bytes": 6624
   },
   "docs/data/frequency.json": {
-   "sha256": "5d34ba59f4e3c17b8bd93b04a4aa81f61ad23c47f3ccb7643c8cde468588f929",
+   "sha256": "75c65a421154c0b4f7b51efe3019dc1c0f1393177854fa42333f61f0fbe3d89e",
    "bytes": 1148
   },
   "docs/data/price_link.json": {
-   "sha256": "8989c676af4e8657fb710ec90507bd2fab517459cd2cdb04c4c685de14a3c742",
-   "bytes": 11524
+   "sha256": "806cd8dae737a8d0a2177eadf75005760103f92337795e7278237b256507460b",
+   "bytes": 11527
   },
   "docs/data/treasury.json": {
-   "sha256": "958005111f79831601a83424ac0b97b73451f9b0570e3396738644a9e8dd8c02",
-   "bytes": 150393
+   "sha256": "b4bff5c2aceb33b608aa512f650c7556cfa2fe9513234da6a4738f8183fc3263",
+   "bytes": 150911
   }
  },
  "events_snapshot": null
